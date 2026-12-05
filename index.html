@@ -1,0 +1,1297 @@
+<!doctype html>
+<html lang="pt-BR" class="sem-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#F8F6F1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="Conheça os 7 Lugares Emocionais do Método O Seu Lugar® e responda ao diagnóstico gratuito de Alinne e Evandro.">
+  <title>Diagnóstico dos 7 Lugares Emocionais | Método O Seu Lugar®</title>
+
+  <link
+    rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&amp;family=Playfair+Display:ital,wght@0,500;0,600;1,500&amp;display=swap"
+    media="print"
+    onload="this.media='all'"
+  >
+
+  <style>
+    :root {
+      color-scheme: light;
+      --verde-principal: #365347;
+      --verde-escuro: #294137;
+      --verde-suave: #E8EEE9;
+      --fundo-principal: #F8F6F1;
+      --branco: #FFFFFF;
+      --texto-principal: #303530;
+      --borda: #D5DED7;
+      --secundario: #56665C;
+      --fonte-titulos: 'Playfair Display', Georgia, 'Times New Roman', serif;
+      --fonte-textos: 'Montserrat', 'Avenir Next', 'Segoe UI', Arial, sans-serif;
+      --border-radius: 12px;
+      --margem: clamp(1.2rem, 5.6vw, 5.5rem);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    [hidden], .sem-js .iniciar { display: none !important; }
+    html { -webkit-text-size-adjust: 100%; }
+
+    body {
+      margin: 0;
+      background: var(--fundo-principal);
+      color: var(--texto-principal);
+      font-family: var(--fonte-textos);
+      font-size: 1rem;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    h1, h2, p, figure { margin: 0; }
+
+    h1, h2, .frase-metodo {
+      color: var(--verde-escuro);
+      font-family: var(--fonte-titulos);
+      font-weight: 500;
+    }
+
+    h1, h2 { letter-spacing: -.04em; line-height: 1.12; }
+    h1 em, h2 em { font-weight: inherit; color: var(--verde-principal); }
+    h2 { font-size: clamp(2.15rem, 3.4vw, 3.55rem); }
+    p + p { margin-top: .9rem; }
+    strong { font-weight: 600; }
+    a { color: inherit; }
+    button, a { -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
+    button { font: inherit; }
+
+    :focus-visible { outline: 3px solid var(--verde-principal); outline-offset: 4px; }
+    h1[tabindex]:focus, h2[tabindex]:focus, main[tabindex]:focus { outline: none; }
+    ::selection { background: var(--verde-principal); color: var(--branco); }
+
+    .limite {
+      width: min(80rem, calc(100% - var(--margem) * 2));
+      margin-inline: auto;
+    }
+
+    .pular {
+      position: fixed;
+      top: .6rem;
+      left: .6rem;
+      z-index: 5;
+      padding: .7rem 1.15rem;
+      border-radius: var(--border-radius);
+      background: var(--verde-escuro);
+      color: white;
+      transform: translateY(-180%);
+    }
+
+    .pular:focus { transform: translateY(0); }
+
+    /* Cabeçalho */
+    .topo {
+      border-bottom: 1px solid var(--borda);
+      background: var(--fundo-principal);
+    }
+
+    .barra {
+      min-height: 5.25rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .assinatura-marca {
+      display: inline-flex;
+      align-items: center;
+      gap: .83rem;
+      color: var(--verde-escuro);
+      text-decoration: none;
+      flex-shrink: 0;
+    }
+
+    .marca-arco { position: relative; width: 2.25rem; height: 2.65rem; }
+
+    .marca-arco i {
+      position: absolute;
+      bottom: 0;
+      border: 1.6px solid var(--verde-principal);
+      border-bottom: 0;
+      border-radius: 3rem 3rem 0 0;
+    }
+
+    .marca-arco i:nth-child(1) { inset: 0; }
+    .marca-arco i:nth-child(2) { inset: .34rem .31rem 0; }
+    .marca-arco i:nth-child(3) { inset: .69rem .63rem 0; }
+
+    .marca-texto { display: flex; flex-direction: column; gap: .16rem; }
+    .nome-marca, .nome-rodape { font-family: var(--fonte-titulos); font-weight: 500; }
+    .nome-marca { font-size: 1.73rem; letter-spacing: -.047em; line-height: 1.08; }
+
+    .nome-marca sup, .nome-rodape sup {
+      font-family: var(--fonte-textos);
+      font-size: .38em;
+      font-weight: 500;
+      vertical-align: super;
+      margin-left: .1em;
+      letter-spacing: 0;
+    }
+
+    .autores-marca {
+      font-size: .75rem;
+      text-transform: uppercase;
+      letter-spacing: .115em;
+      color: var(--secundario);
+      line-height: 1.25;
+    }
+
+    .nav-inicial { display: flex; gap: clamp(1.2rem, 3vw, 3rem); align-items: center; }
+    .nav-lugares { font-size: .9rem; font-weight: 500; text-underline-offset: .28em; text-decoration: none; }
+    .nav-lugares:hover, .btn-voltar:hover { text-decoration: underline; }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 3.25rem;
+      max-width: 100%;
+      border: 1px solid transparent;
+      border-radius: var(--border-radius);
+      padding: .88rem 1.5rem;
+      font: 600 .875rem/1.38 var(--fonte-textos);
+      letter-spacing: .025em;
+      text-align: center;
+      text-transform: uppercase;
+      text-decoration: none;
+      cursor: pointer;
+      transition: background-color .18s, color .18s, border-color .18s;
+    }
+
+    .btn-principal { background: var(--verde-principal); color: var(--branco); }
+    .btn-principal:hover { background: var(--verde-escuro); }
+
+    .btn-menu, .btn-voltar {
+      min-height: 2.75rem;
+      padding: .65rem 1.2rem;
+      font-size: .875rem;
+      border: 1px solid var(--verde-principal);
+      background: transparent;
+      color: var(--verde-escuro);
+      text-transform: none;
+      letter-spacing: 0;
+    }
+
+    .btn-menu:hover, .btn-voltar:hover { background: var(--verde-suave); }
+    .btn-voltar { font-weight: 600; border-radius: var(--border-radius); cursor: pointer; text-underline-offset: .2em; }
+
+    .rotulo {
+      font-family: var(--fonte-textos);
+      font-size: .78rem;
+      font-weight: 600;
+      line-height: 1.5;
+      letter-spacing: .13em;
+      text-transform: uppercase;
+      color: var(--verde-principal);
+    }
+
+    .rotulo-com-linha { display: flex; align-items: center; gap: .85rem; }
+    .rotulo-com-linha::before { content: ''; height: 1px; flex: 0 0 1.8rem; background: currentColor; opacity: .8; }
+
+    /* Apresentação */
+    .abertura {
+      display: grid;
+      grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+      align-items: center;
+      gap: clamp(2rem, 5.8vw, 5.8rem);
+      padding-block: clamp(3rem, 5vw, 5.1rem) clamp(3.5rem, 6vw, 6.5rem);
+    }
+
+    .texto-abertura h1 {
+      max-width: 14.6em;
+      font-size: clamp(2.75rem, 4.4vw, 4.45rem);
+      margin: 1.25rem 0 1.4rem;
+    }
+
+    .entrada { max-width: 39rem; font-size: 1.025rem; }
+    .texto-abertura .btn { margin-top: 1.6rem; }
+    .legenda-cta { font-size: .8rem; font-weight: 500; color: var(--secundario); margin-top: .78rem; }
+    .legenda-cta span { padding-inline: .32rem; color: var(--verde-principal); }
+
+    .portal { position: relative; margin: .9rem .92rem .1rem 0; isolation: isolate; }
+
+    .portal::before {
+      content: '';
+      position: absolute;
+      z-index: -1;
+      inset: -.9rem -.9rem .8rem .9rem;
+      border: 1px solid #9DAEA1;
+      border-radius: 50% 50% .3rem .3rem / 39% 39% .3rem .3rem;
+    }
+
+    .janela {
+      aspect-ratio: 4 / 4.85;
+      max-height: 41rem;
+      overflow: hidden;
+      background: var(--verde-suave);
+      border-radius: 50% 50% .3rem .3rem / 39% 39% .3rem .3rem;
+    }
+
+    .janela img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 55%; }
+    .faixa-metodo { background: var(--verde-suave); border-block: 1px solid var(--borda); }
+
+    .notas-metodo {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, .95fr);
+      align-items: center;
+      gap: clamp(2rem, 6.5vw, 7rem);
+      padding-block: clamp(2.8rem, 5vw, 5rem);
+    }
+
+    .chamada-metodo .rotulo { margin-bottom: 1.05rem; }
+    .frase-metodo { font-size: clamp(1.65rem, 2.4vw, 2.65rem); line-height: 1.26; letter-spacing: -.028em; }
+    .frase-metodo.enfase { font-style: italic; color: var(--verde-principal); margin-top: .4rem; }
+    .explicacao-metodo { border-left: 1px solid #B7C5B9; padding-left: clamp(1.5rem, 4.3vw, 4.8rem); }
+    .explicacao-metodo strong { color: var(--verde-escuro); }
+
+    /* Cards dos sete lugares */
+    .guia {
+      display: grid;
+      grid-template-columns: minmax(0, .84fr) minmax(0, 1.25fr);
+      align-items: start;
+      gap: clamp(2rem, 6vw, 6rem);
+      padding-block: clamp(3.6rem, 7vw, 7rem);
+    }
+
+    .introducao-guia { position: sticky; top: 2rem; }
+    .introducao-guia h2 { margin: 1.15rem 0 1.38rem; }
+    .introducao-guia > p:last-child { max-width: 32rem; }
+    .cartoes { display: grid; gap: .8rem; }
+    .cartao { border: 1px solid var(--borda); border-radius: var(--border-radius); background: var(--branco); }
+    .cartao[open] { background: var(--verde-suave); border-color: #BDCCC0; }
+
+    .cartao summary {
+      display: grid;
+      grid-template-columns: auto minmax(0, 1fr) auto;
+      align-items: start;
+      gap: 1rem;
+      padding: 1.2rem 1.35rem;
+      list-style: none;
+      cursor: pointer;
+      border-radius: var(--border-radius);
+    }
+
+    .cartao summary::-webkit-details-marker { display: none; }
+    .cartao summary::marker { content: ''; }
+    .cartao summary:hover .nome-lugar { text-decoration: underline; text-underline-offset: .2em; }
+
+    .indice-lugar {
+      min-width: 2.35rem;
+      height: 2.35rem;
+      display: grid;
+      place-items: center;
+      font-family: var(--fonte-titulos);
+      font-size: 1.1rem;
+      line-height: 1;
+      color: var(--verde-principal);
+      border: 1px solid #BCCBBF;
+      border-radius: 50%;
+      font-variant-numeric: lining-nums;
+    }
+
+    .nome-lugar { display: block; font-size: .85rem; font-weight: 600; color: var(--verde-principal); line-height: 1.45; }
+
+    .gancho {
+      display: block;
+      font-family: var(--fonte-titulos);
+      font-weight: 500;
+      color: var(--verde-escuro);
+      font-size: clamp(1.25rem, 1.65vw, 1.55rem);
+      line-height: 1.26;
+      letter-spacing: -.015em;
+      margin-top: .3rem;
+    }
+
+    .sinal { position: relative; width: 1.25rem; height: 1.5rem; align-self: center; }
+
+    .sinal::before, .sinal::after {
+      content: '';
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: .82rem;
+      height: 1.5px;
+      background: var(--verde-principal);
+      transform: translate(-50%, -50%);
+    }
+
+    .sinal::after { transform: translate(-50%, -50%) rotate(90deg); }
+    .cartao[open] .sinal::after { display: none; }
+    .descricao-lugar { padding: 0 2.9rem 1.35rem 4.7rem; }
+
+    .convite {
+      margin-bottom: clamp(3.5rem, 6vw, 6rem);
+      padding: clamp(2rem, 4.8vw, 5rem);
+      position: relative;
+      isolation: isolate;
+      overflow: hidden;
+      border-radius: var(--border-radius);
+      background: var(--verde-escuro);
+      color: var(--branco);
+    }
+
+    .convite-texto { max-width: 43rem; width: 75%; }
+    .convite h2 { color: var(--fundo-principal); max-width: 16em; margin-bottom: 1rem; }
+    .convite p { max-width: 40rem; }
+    .convite .btn { margin-top: 1.55rem; }
+    .btn-claro { background: var(--fundo-principal); color: var(--verde-escuro); }
+    .btn-claro:hover { background: var(--verde-suave); }
+    .convite .legenda-cta, .convite .legenda-cta span { color: #D9E2DA; }
+    .convite :focus-visible { outline-color: white; }
+
+    .arcos-convite {
+      pointer-events: none;
+      position: absolute;
+      z-index: -1;
+      right: -3rem;
+      bottom: -2rem;
+      width: 33%;
+      height: 91%;
+      opacity: .48;
+    }
+
+    .arcos-convite i {
+      position: absolute;
+      border: 1px solid #91A895;
+      border-bottom: 0;
+      border-radius: 100em 100em 0 0;
+      inset: 0;
+    }
+
+    .arcos-convite i:nth-child(2) { inset: 6% 5% 0; }
+    .arcos-convite i:nth-child(3) { inset: 12% 10% 0; }
+    .arcos-convite i:nth-child(4) { inset: 18% 15% 0; }
+    .arcos-convite i:nth-child(5) { inset: 24% 20% 0; }
+    .arcos-convite i:nth-child(6) { inset: 30% 25% 0; }
+    .arcos-convite i:nth-child(7) { inset: 36% 30% 0; }
+
+    /* Questionário e devolutiva */
+    .area-fluxo {
+      min-height: calc(100vh - 5.25rem);
+      min-height: calc(100svh - 5.25rem);
+      padding: clamp(1.8rem, 5.2vw, 5rem) var(--margem);
+    }
+
+    .limite-fluxo { width: min(100%, 44.5rem); margin-inline: auto; }
+    .orientacoes { margin-bottom: 1.65rem; }
+    .orientacoes h2 { margin-bottom: 1rem; font-size: clamp(2.05rem, 3.5vw, 3.35rem); }
+    .orientacoes p + p { margin-top: .55rem; }
+    .orientacoes .tempo { color: var(--secundario); font-size: .9rem; font-weight: 500; }
+
+    .painel-pergunta, .painel-final {
+      border: 1px solid var(--borda);
+      border-radius: var(--border-radius);
+      background: var(--branco);
+      box-shadow: 0 .65rem 2.8rem rgb(41 65 55 / .045);
+    }
+
+    .painel-pergunta { padding: clamp(1.55rem, 4.5vw, 3.7rem); }
+    .area-fluxo.somente-pergunta { display: grid; align-items: center; }
+
+    #pergunta {
+      margin: 1.65rem 0 2rem;
+      font: 500 clamp(1.45rem, 2.45vw, 2.35rem)/1.34 var(--fonte-textos);
+      letter-spacing: -.032em;
+      color: var(--verde-escuro);
+    }
+
+    .opcoes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .85rem; }
+
+    .opcao {
+      min-height: 3.5rem;
+      padding: .75rem;
+      border: 1px solid #81988A;
+      border-radius: var(--border-radius);
+      background: var(--branco);
+      color: var(--verde-escuro);
+      font: 600 1rem/1.4 var(--fonte-textos);
+      letter-spacing: .06em;
+      cursor: pointer;
+    }
+
+    @media (hover: hover) {
+      .opcao:hover { background: var(--verde-suave); border-color: var(--verde-principal); }
+    }
+
+    .opcao[aria-pressed="true"] { border-color: var(--verde-principal); background: var(--verde-principal); color: white; }
+    .painel-final { padding: clamp(1.6rem, 4.5vw, 3.6rem); text-align: center; }
+
+    .selo-conclusao {
+      display: grid;
+      place-items: center;
+      width: 3.4rem;
+      height: 3.4rem;
+      margin: 0 auto 1.3rem;
+      border: 1px solid var(--borda);
+      border-radius: 50%;
+      background: var(--verde-suave);
+    }
+
+    .selo-conclusao::before {
+      content: '';
+      width: 1.2rem;
+      height: .65rem;
+      border-left: 2px solid var(--verde-principal);
+      border-bottom: 2px solid var(--verde-principal);
+      transform: translateY(-.12rem) rotate(-45deg);
+    }
+
+    .abertura-final { margin-top: .75rem; font-family: var(--fonte-titulos); font-size: 1.35rem; line-height: 1.42; color: var(--verde-principal); }
+    .corpo-final { margin: 1.5rem auto; max-width: 34rem; }
+    .nota-whatsapp { max-width: 30rem; margin: .75rem auto .4rem; color: var(--secundario); font-size: .875rem; }
+
+    .link-texto {
+      display: inline-flex;
+      align-items: center;
+      min-height: 2.75rem;
+      padding: .5rem .2rem;
+      font-size: .9rem;
+      font-weight: 600;
+      text-underline-offset: .22em;
+      color: var(--verde-principal);
+    }
+
+    .assinatura-final {
+      display: grid;
+      justify-items: center;
+      gap: .12rem;
+      margin-top: 1.25rem;
+      padding-top: 1.4rem;
+      border-top: 1px solid var(--borda);
+      color: var(--secundario);
+      font-size: .875rem;
+    }
+
+    .assinatura-final strong { font: italic 500 1.65rem/1.4 var(--fonte-titulos); color: var(--verde-principal); }
+    .revisao h2 { margin: .7rem 0 1.5rem; }
+    .lista-revisao { list-style: none; margin: 0 0 1.4rem; padding: 0; border-top: 1px solid var(--borda); }
+
+    .item-revisao {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto auto;
+      align-items: center;
+      gap: .75rem;
+      padding: .85rem 0;
+      border-bottom: 1px solid var(--borda);
+    }
+
+    .valor-revisao {
+      min-width: 3.15rem;
+      text-align: center;
+      padding: .15rem .5rem;
+      border-radius: .45rem;
+      color: var(--verde-escuro);
+      background: var(--verde-suave);
+      font-size: .85rem;
+      font-weight: 600;
+    }
+
+    .editar {
+      min-height: 2.75rem;
+      border: 0;
+      border-radius: .4rem;
+      padding: .4rem .6rem;
+      background: transparent;
+      color: var(--verde-principal);
+      text-decoration: underline;
+      text-underline-offset: .18em;
+      cursor: pointer;
+      font: 600 .875rem/1.4 var(--fonte-textos);
+    }
+
+    .editar:hover { background: var(--verde-suave); }
+
+    /* Rodapé */
+    .rodape { background: var(--verde-suave); border-top: 1px solid var(--borda); }
+    .rodape-conteudo { display: flex; justify-content: space-between; align-items: center; gap: 2rem; padding-block: 2.5rem; color: var(--verde-escuro); }
+    .nome-rodape { margin-top: .25rem; font-size: 2.2rem; letter-spacing: -.05em; line-height: 1.15; }
+    .nome-rodape + p { margin-top: .4rem; font-size: .875rem; }
+    .manifesto { margin: 0; font: italic 500 1.15rem/1.45 var(--fonte-titulos); }
+    .aviso-js { margin-block: 1.5rem; }
+
+    /* Ajustes para tablet e celular */
+    @media (max-width: 55rem) {
+      .abertura { grid-template-columns: minmax(0, 1.18fr) minmax(0, .84fr); gap: 1.9rem; }
+      .texto-abertura h1 { font-size: clamp(2.5rem, 4.85vw, 3.15rem); }
+      .guia { grid-template-columns: minmax(0, .8fr) minmax(0, 1.25fr); gap: 1.9rem; }
+      .cartao summary { padding-inline: 1rem; gap: .75rem; }
+      .descricao-lugar { padding-inline: 4.1rem 1.4rem; }
+    }
+
+    @media (max-width: 46rem) {
+      .barra { min-height: 4.3rem; }
+      .nav-lugares { display: none; }
+      .abertura { display: flex; flex-direction: column; align-items: stretch; gap: 2.4rem; padding-block: 2.3rem 2.65rem; }
+      .texto-abertura h1 { max-width: 15em; margin-block: 1rem 1.05rem; font-size: clamp(2.25rem, 7vw, 3.1rem); }
+      .entrada { max-width: none; font-size: 1rem; }
+      .portal { width: min(90%, 27rem); margin: .7rem auto 0; }
+      .janela { aspect-ratio: 1.15; }
+      .notas-metodo, .guia { grid-template-columns: 1fr; }
+      .notas-metodo { gap: 1.4rem; }
+      .explicacao-metodo { border-left: 0; border-top: 1px solid #B7C5B9; padding: 1.3rem 0 0; }
+      .guia { gap: 1.6rem; padding-block: 3rem; }
+      .introducao-guia { position: static; }
+      .introducao-guia h2 { margin-block: .85rem; }
+      .introducao-guia > p:last-child { max-width: none; }
+      .convite-texto { width: 100%; }
+      .arcos-convite { width: 70%; right: -52%; opacity: .22; }
+      .area-fluxo { min-height: calc(100vh - 4.3rem); min-height: calc(100svh - 4.3rem); }
+      .painel-pergunta { padding: 1.5rem; }
+      #pergunta { margin: 1.15rem 0 1.5rem; }
+    }
+
+    @media (max-width: 33rem) {
+      .barra { gap: .5rem; }
+      .verbo-menu { display: none; }
+      .palavra-menu { text-transform: capitalize; }
+      .assinatura-marca { gap: .55rem; }
+      .marca-arco { width: 1.8rem; height: 2.13rem; }
+      .nome-marca { font-size: 1.48rem; }
+      .autores-marca { font-size: .75rem; letter-spacing: .055em; }
+      .btn-menu, .btn-voltar { padding: .55rem .8rem; }
+      .btn-principal, .btn-claro { width: 100%; }
+      .texto-abertura .legenda-cta, .convite .legenda-cta { text-align: center; }
+      .rotulo { letter-spacing: .085em; }
+      .rotulo-com-linha { gap: .55rem; }
+      .rotulo-com-linha::before { flex-basis: 1.1rem; }
+      .cartao summary { gap: .63rem; grid-template-columns: 1.85rem minmax(0, 1fr) 1rem; padding: .95rem .85rem; }
+      .indice-lugar { min-width: auto; height: 1.85rem; font-size: .93rem; }
+      .descricao-lugar { padding: 0 1rem 1.1rem; }
+      .convite { padding: 1.65rem 1.15rem; }
+      .rodape-conteudo { align-items: start; flex-direction: column; gap: 1.2rem; }
+      .orientacoes { margin-bottom: 1.2rem; }
+      .painel-pergunta { padding: 1.35rem 1.1rem; }
+      .item-revisao { grid-template-columns: auto minmax(0, 1fr); gap: .2rem .5rem; }
+      .texto-revisao { grid-column: 1 / -1; }
+      .editar { justify-self: start; }
+    }
+
+    @media (max-width: 21rem) {
+      :root { --margem: .9rem; }
+      .assinatura-marca { gap: .4rem; }
+      .btn-menu { padding-inline: .62rem; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; transition: none !important; }
+    }
+  </style>
+</head>
+
+<body>
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="topo">
+    <div class="limite barra">
+      <a href="#inicio" class="assinatura-marca" data-navegar="inicio" aria-label="Método O Seu Lugar®, início">
+        <span class="marca-arco" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span class="marca-texto">
+          <span class="nome-marca">O Seu Lugar<sup>®</sup></span>
+          <span class="autores-marca">Alinne e Evandro</span>
+        </span>
+      </a>
+
+      <nav class="nav-inicial" aria-label="Navegação principal" id="nav-inicial">
+        <a class="nav-lugares" href="#lugares" data-navegar="lugares">Os 7 lugares</a>
+        <a class="btn btn-menu iniciar" href="#diagnostico" data-comecar aria-label="Fazer diagnóstico">
+          <span class="verbo-menu">Fazer&nbsp;</span><span class="palavra-menu">diagnóstico</span>
+        </a>
+      </nav>
+
+      <button class="btn-voltar" type="button" id="voltar" hidden>Voltar</button>
+    </div>
+  </header>
+
+  <main id="conteudo" tabindex="-1">
+
+    <!-- SEÇÃO 1 — Apresentação -->
+    <section id="inicio" aria-labelledby="titulo-inicio">
+      <div class="limite abertura">
+        <div class="texto-abertura">
+          <p class="rotulo rotulo-com-linha">Diagnóstico dos 7 Lugares Emocionais</p>
+
+          <h1 id="titulo-inicio" tabindex="-1">Você está tentando mudar sua vida sem mudar o <em>lugar emocional</em> de onde está vivendo.</h1>
+
+          <div class="entrada">
+            <p>Você trabalha, estuda, se dedica, busca conhecimento e tenta fazer diferente. Mas por que algumas situações continuam se repetindo?</p>
+            <p>No relacionamento, na família, na carreira, no dinheiro e até na dificuldade de cuidar de si mesma.</p>
+          </div>
+
+          <a class="btn btn-principal iniciar" href="#diagnostico" data-comecar>Começar meu diagnóstico gratuito</a>
+          <p class="legenda-cta">Rápido <span>•</span> Gratuito <span>•</span> Autoconhecimento</p>
+        </div>
+
+        <figure class="portal">
+          <div class="janela">
+            <img width="280" height="350" fetchpriority="high" decoding="async"
+              alt="Uma poltrona de madeira e palhinha em um canto tranquilo, iluminado pelo sol."
+              src="data:image/avif;base64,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">
+          </div>
+        </figure>
+      </div>
+
+      <div class="faixa-metodo">
+        <div class="limite notas-metodo">
+          <div class="chamada-metodo">
+            <p class="rotulo rotulo-com-linha">Método O Seu Lugar®</p>
+            <p class="frase-metodo">Não é falta de esforço, conhecimento ou capacidade.</p>
+            <p class="frase-metodo enfase">Você está ocupando um lugar que não te pertence.</p>
+          </div>
+          <div class="explicacao-metodo">
+            <p>Dentro do Método O Seu Lugar®, trabalhamos com 7 Lugares Emocionais que podem influenciar suas escolhas, seus comportamentos e seus resultados.</p>
+            <p><strong>Descubra qual dos 7 Lugares Emocionais você está ocupando e dê o primeiro passo para retomar o seu lugar.</strong></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 2 — Os sete lugares -->
+    <section id="lugares" aria-labelledby="titulo-lugares">
+      <div class="limite guia">
+        <div class="introducao-guia">
+          <p class="rotulo rotulo-com-linha">Conheça os 7 Lugares Emocionais</p>
+          <h2 id="titulo-lugares" tabindex="-1">Se você não está ocupando o seu lugar, <em>qual lugar está ocupando?</em></h2>
+          <p>Conheça os 7 Lugares Emocionais e perceba como eles podem estar influenciando seus relacionamentos, sua carreira, seu dinheiro e sua prosperidade.</p>
+        </div>
+
+        <div class="cartoes">
+          <details class="cartao" open>
+            <summary>
+              <span class="indice-lugar" aria-hidden="true">01</span>
+              <span>
+                <span class="nome-lugar">Lugar da Distância Silenciosa</span>
+                <span class="gancho">Todo mundo tem você com quem contar. Mas com quem você conta?</span>
+              </span>
+              <span class="sinal" aria-hidden="true"></span>
+            </summary>
+            <p class="descricao-lugar">Você guarda seus sentimentos, enfrenta suas dificuldades sozinha, não pede ajuda e tem dificuldade de expressar suas necessidades, inclusive no ambiente profissional. Trabalha muito, mas nem sempre se posiciona para conquistar novas oportunidades.</p>
+          </details>
+
+          <details class="cartao">
+            <summary>
+              <span class="indice-lugar" aria-hidden="true">02</span>
+              <span>
+                <span class="nome-lugar">Lugar da Defesa e Reatividade</span>
+                <span class="gancho">Quanto da sua energia você gasta tentando provar o seu valor?</span>
+              </span>
+              <span class="sinal" aria-hidden="true"></span>
+            </summary>
+            <p class="descricao-lugar">Você sente necessidade de se defender, justificar suas escolhas e provar sua capacidade. Isso pode gerar conflitos nos relacionamentos, dificultar parcerias profissionais e comprometer decisões financeiras.</p>
+          </details>
+
+          <details class="cartao">
+            <summary>
+              <span class="indice-lugar" aria-hidden="true">03</span>
+              <span>
+                <span class="nome-lugar">Lugar do Desequilíbrio de Troca</span>
+                <span class="gancho">Por que você entrega tanto e recebe tão pouco?</span>
+              </span>
+              <span class="sinal" aria-hidden="true"></span>
+            </summary>
+            <p class="descricao-lugar">Você entrega mais do que recebe, tem dificuldade de cobrar pelo seu trabalho, aceitar ajuda e investir em si mesma. Trabalha muito, mas seu retorno financeiro nem sempre corresponde à sua dedicação.</p>
+          </details>
+
+          <details class="cartao">
+            <summary>
+              <span class="indice-lugar" aria-hidden="true">04</span>
+              <span>
+                <span class="nome-lugar">Lugar de Mãe</span>
+                <span class="gancho">Se você não lembrar, cobrar e organizar, ninguém faz?</span>
+              </span>
+              <span class="sinal" aria-hidden="true"></span>
+            </summary>
+            <p class="descricao-lugar">Você assume responsabilidades de outros adultos, controla, orienta e supervisiona tudo. Em casa ou no trabalho, tem dificuldade de delegar e acaba tão envolvida nas tarefas dos outros que não encontra tempo para o próprio crescimento.</p>
+          </details>
+
+          <details class="cartao">
+            <summary>
+              <span class="indice-lugar" aria-hidden="true">05</span>
+              <span>
+                <span class="nome-lugar">Lugar de Salvadora</span>
+                <span class="gancho">Você ajuda todo mundo a prosperar. E você?</span>
+              </span>
+              <span class="sinal" aria-hidden="true"></span>
+            </summary>
+            <p class="descricao-lugar">Você assume os problemas dos outros, oferece seu tempo, conhecimento e até seu dinheiro para ajudá-los. Enquanto contribui para o crescimento de tantas pessoas, acaba adiando seus próprios sonhos, projetos e oportunidades financeiras.</p>
+          </details>
+
+          <details class="cartao">
+            <summary>
+              <span class="indice-lugar" aria-hidden="true">06</span>
+              <span>
+                <span class="nome-lugar">Lugar de Fuga</span>
+                <span class="gancho">Quanto está custando a decisão que você continua adiando?</span>
+              </span>
+              <span class="sinal" aria-hidden="true"></span>
+            </summary>
+            <p class="descricao-lugar">Você sabe o que precisa fazer, mas continua adiando. Evita olhar para suas finanças, tomar decisões profissionais ou iniciar novos projetos. Busca conhecimento, faz cursos, mas tem dificuldade de transformar o que aprende em resultados.</p>
+          </details>
+
+          <details class="cartao">
+            <summary>
+              <span class="indice-lugar" aria-hidden="true">07</span>
+              <span>
+                <span class="nome-lugar">Lugar de Criança</span>
+                <span class="gancho">De quem você ainda está esperando autorização para crescer e prosperar?</span>
+              </span>
+              <span class="sinal" aria-hidden="true"></span>
+            </summary>
+            <p class="descricao-lugar">Você busca aprovação, tem medo de decepcionar e sente culpa quando escolhe a si mesma. Tem dificuldade de assumir riscos, reconhecer seus talentos e se permitir conquistar uma vida diferente daquela que sua família viveu.</p>
+          </details>
+        </div>
+      </div>
+
+      <div class="limite">
+        <div class="convite">
+          <div class="convite-texto">
+            <h2>Em quantos desses lugares você se reconheceu?</h2>
+            <p>Você pode ocupar diferentes Lugares Emocionais na sua vida pessoal, familiar, profissional e financeira.</p>
+            <p><strong>Reconhecer esses padrões é o primeiro passo para retomar o seu lugar.</strong></p>
+            <a class="btn btn-claro iniciar" href="#diagnostico" data-comecar>Quero descobrir o meu lugar emocional</a>
+            <p class="legenda-cta">Rápido <span>•</span> Gratuito <span>•</span> Autoconhecimento</p>
+          </div>
+          <div class="arcos-convite" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 3 — Diagnóstico -->
+    <section id="diagnostico" class="area-fluxo" aria-label="Diagnóstico" hidden>
+      <div class="limite-fluxo">
+        <div id="orientacoes" class="orientacoes">
+          <h2 id="titulo-orientacoes" tabindex="-1">Chegou o momento de olhar para você.</h2>
+          <p>Responda às perguntas pensando em como você tem vivido nos últimos três meses, na sua vida pessoal, familiar, profissional e financeira.</p>
+          <p>Não existem respostas certas ou erradas. Seja sincera com você mesma.</p>
+          <!-- Estimativa do texto aprovado, a confirmar com uma participante. -->
+          <p class="tempo">Leva menos de 1 minuto.</p>
+        </div>
+
+        <div class="painel-pergunta">
+          <p class="rotulo rotulo-com-linha">Método O Seu Lugar®</p>
+          <h2 id="pergunta" tabindex="-1"></h2>
+          <div class="opcoes" role="group" aria-labelledby="pergunta">
+            <button type="button" class="opcao" data-resposta="sim" aria-pressed="false">SIM</button>
+            <button type="button" class="opcao" data-resposta="nao" aria-pressed="false">NÃO</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 4 — Conclusão e revisão -->
+    <section id="conclusao" class="area-fluxo" aria-label="Conclusão do diagnóstico" hidden>
+      <div id="devolutiva" class="limite-fluxo painel-final">
+        <span class="selo-conclusao" aria-hidden="true"></span>
+        <h2 id="titulo-conclusao" tabindex="-1">Diagnóstico concluído!</h2>
+        <p class="abertura-final">Você acaba de dar o primeiro passo para retomar o seu lugar.</p>
+
+        <div class="corpo-final">
+          <p>Suas respostas revelam padrões emocionais que estão influenciando seus relacionamentos, sua carreira, seu dinheiro e sua prosperidade.</p>
+          <p>Envie suas respostas e receba uma devolutiva personalizada, com um primeiro direcionamento para retomar o seu lugar.</p>
+        </div>
+
+        <button type="button" class="btn btn-principal" id="receber">Quero receber minha devolutiva gratuita</button>
+        <p class="nota-whatsapp">Você será direcionada ao WhatsApp da Alinne, com suas respostas prontas para enviar.</p>
+        <a class="link-texto" href="#revisao" id="revisar">Revisar minhas respostas</a>
+
+        <div class="assinatura-final">
+          <span>Com carinho,</span>
+          <strong>Alinne de Pasinatto</strong>
+          <span>Método O Seu Lugar®</span>
+        </div>
+      </div>
+
+      <div id="revisao" class="limite-fluxo revisao" hidden>
+        <p class="rotulo rotulo-com-linha">Método O Seu Lugar®</p>
+        <h2 id="titulo-revisao" tabindex="-1">Revisar minhas respostas</h2>
+        <ul class="lista-revisao" id="lista-revisao"></ul>
+        <button type="button" class="btn btn-principal" id="terminar-revisao">Concluir revisão</button>
+      </div>
+    </section>
+
+    <noscript>
+      <p class="limite aviso-js">Para responder ao diagnóstico, ative o JavaScript no seu navegador.</p>
+    </noscript>
+  </main>
+
+  <footer class="rodape" id="rodape">
+    <div class="limite rodape-conteudo">
+      <div>
+        <span class="rotulo">Alinne e Evandro</span>
+        <p class="nome-rodape">O Seu Lugar<sup>®</sup></p>
+        <p>Clareza emocional. Maturidade. Prosperidade.</p>
+      </div>
+      <p class="manifesto">Reconheça sua história.<br>Ocupe o seu lugar.<br>Desenvolva o seu potencial.</p>
+    </div>
+  </footer>
+
+  <script>
+    (() => {
+      'use strict';
+
+      const WHATSAPP_ALINNE = '5549999728631';
+
+      const perguntas = [
+        "Você sente que, se não lembrar ou cobrar, ninguém faz?",
+        "Você tem dificuldade de dizer não por medo de decepcionar alguém?",
+        "Você sente que entrega mais do que recebe?",
+        "Mesmo cercada de pessoas, você se sente sozinha?",
+        "Você adia decisões importantes por medo das consequências?",
+        "Quando alguém tem um problema, você sente que precisa resolvê-lo?",
+        "Você sente necessidade de se justificar quando alguém te questiona?",
+        "Você tem tempo e dinheiro para os outros, mas não para você?",
+        "Você tem dificuldade de delegar tarefas?",
+        "Você usa a comida, as compras ou o trabalho para fugir do que sente?",
+        "Você guarda suas preocupações para não incomodar os outros?",
+        "Você precisa da aprovação dos outros para se sentir segura?",
+        "Você assume problemas dos outros, mesmo quando isso te prejudica?",
+        "Você acumula irritação e acaba descontando nas pessoas mais próximas?",
+        "Você tem dificuldade de cobrar um valor justo pelo seu trabalho?",
+        "Você busca conhecimento, mas tem dificuldade de colocá-lo em prática?",
+        "Quando algo te machuca, você prefere ficar em silêncio e se afastar?",
+        "Você orienta outros adultos mesmo quando eles não pedem sua opinião?",
+        "Você tem dificuldade de aproveitar suas conquistas quando alguém que ama está passando por dificuldades?",
+        "Você reage de forma impulsiva e depois se arrepende?",
+        "Você sente culpa ao imaginar que pode prosperar mais do que sua família?",
+        "Você entrega mais do que foi combinado, mesmo quando isso te prejudica?",
+        "Você tem dificuldade de pedir ajuda, mesmo quando está sobrecarregada?",
+        "Você sente que precisa supervisionar as responsabilidades dos outros?",
+        "Você espera a vida ficar mais tranquila para começar a cuidar de si ou realizar seus projetos?",
+        "Você sente que precisa provar constantemente o seu valor?",
+        "Você deixa seus sonhos e projetos de lado para resolver os problemas dos outros?",
+        "Você deixa de fazer o que deseja por medo do julgamento dos outros?"
+      ];
+
+      // Gabarito interno. Os números correspondem à ordem das perguntas.
+      const lugaresEmocionais = {
+        distanciaSilenciosa: [4, 11, 17, 23],
+        defesaReatividade: [7, 14, 20, 26],
+        desequilibrioTroca: [3, 8, 15, 22],
+        lugarMae: [1, 9, 18, 24],
+        lugarSalvadora: [6, 13, 19, 27],
+        lugarFuga: [5, 10, 16, 25],
+        lugarCrianca: [2, 12, 21, 28]
+      };
+
+      const niveis = [
+        'Não identificado',
+        'Baixa',
+        'Moderada',
+        'Elevada',
+        'Muito elevada'
+      ];
+
+      function calcularResultado(respostas) {
+        if (respostas.includes(null)) return null;
+
+        const porLugar = {};
+
+        for (const [lugar, numeros] of Object.entries(lugaresEmocionais)) {
+          const pontos = numeros.reduce((soma, numero) => {
+            return soma + Number(respostas[numero - 1]);
+          }, 0);
+
+          porLugar[lugar] = { pontos, presenca: niveis[pontos] };
+        }
+
+        const maior = Math.max(...Object.values(porLugar).map(lugar => lugar.pontos));
+        const predominantes = maior === 0
+          ? []
+          : Object.keys(porLugar).filter(lugar => porLugar[lugar].pontos === maior);
+
+        return { porLugar, predominantes };
+      }
+
+      // Guarda o preenchimento na aba atual para permitir voltar e revisar.
+      const chave = 'oseulugar.diagnostico.v1:' + location.pathname;
+      const respostasVazias = () => Array(perguntas.length).fill(null);
+
+      function restaurarRespostas() {
+        try {
+          const salvas = JSON.parse(sessionStorage.getItem(chave));
+
+          if (!Array.isArray(salvas) || salvas.length !== perguntas.length) {
+            return respostasVazias();
+          }
+
+          if (!salvas.every(valor => valor === null || typeof valor === 'boolean')) {
+            return respostasVazias();
+          }
+
+          const pendente = salvas.indexOf(null);
+          if (pendente !== -1 && salvas.slice(pendente).some(valor => valor !== null)) {
+            return respostasVazias();
+          }
+
+          return salvas;
+        } catch {
+          return respostasVazias();
+        }
+      }
+
+      const respostas = restaurarRespostas();
+      let resultadoInterno = calcularResultado(respostas);
+
+      function registrarResposta(indice, valor) {
+        respostas[indice] = valor;
+        resultadoInterno = calcularResultado(respostas);
+
+        try {
+          sessionStorage.setItem(chave, JSON.stringify(respostas));
+        } catch {
+          // Se o navegador bloquear o armazenamento, a revisão continua em memória.
+        }
+      }
+
+      const porId = id => document.getElementById(id);
+      const inicio = porId('inicio');
+      const lugares = porId('lugares');
+      const diagnostico = porId('diagnostico');
+      const conclusao = porId('conclusao');
+      const orientacoes = porId('orientacoes');
+      const perguntaAtual = porId('pergunta');
+      const opcoes = [...document.querySelectorAll('[data-resposta]')];
+      const revisao = porId('revisao');
+      const listaRevisao = porId('lista-revisao');
+
+      const fragmentos = {
+        inicio: 'inicio',
+        lugares: 'lugares',
+        pergunta: 'diagnostico',
+        edicao: 'diagnostico',
+        conclusao: 'conclusao',
+        revisao: 'revisao'
+      };
+
+      let rotaAtual;
+      let indiceRevisado = null;
+      let historicoDisponivel = true;
+      const historicoLocal = [];
+
+      function validarRota(pagina, indice, temAnterior) {
+        const pendente = respostas.indexOf(null);
+
+        if (['conclusao', 'revisao', 'edicao'].includes(pagina) && pendente !== -1) {
+          pagina = 'pergunta';
+          indice = pendente;
+        }
+
+        if (pagina === 'pergunta' || pagina === 'edicao') {
+          const limite = pendente === -1 ? perguntas.length - 1 : pendente;
+          const sugerido = pendente === -1 ? 0 : pendente;
+          indice = Number.isInteger(indice)
+            ? Math.max(0, Math.min(indice, limite))
+            : sugerido;
+        } else {
+          indice = 0;
+        }
+
+        return { chave, pagina, indice, temAnterior: Boolean(temAnterior) };
+      }
+
+      function lerRota() {
+        const hash = location.hash.slice(1) || 'inicio';
+        const salvo = history.state;
+
+        if (salvo && salvo.chave === chave && fragmentos[salvo.pagina] === hash) {
+          return validarRota(salvo.pagina, salvo.indice, salvo.temAnterior);
+        }
+
+        const pagina = Object.keys(fragmentos).find(nome => fragmentos[nome] === hash) || 'inicio';
+        return validarRota(pagina, null, false);
+      }
+
+      function montarRevisao() {
+        const itens = document.createDocumentFragment();
+
+        perguntas.forEach((pergunta, indice) => {
+          const item = document.createElement('li');
+          item.className = 'item-revisao';
+
+          const texto = document.createElement('span');
+          texto.className = 'texto-revisao';
+          texto.textContent = pergunta;
+
+          const valor = document.createElement('strong');
+          valor.className = 'valor-revisao';
+          valor.textContent = respostas[indice] ? 'SIM' : 'NÃO';
+
+          const editar = document.createElement('button');
+          editar.type = 'button';
+          editar.className = 'editar';
+          editar.dataset.editar = String(indice);
+          editar.textContent = 'Alterar';
+          editar.setAttribute('aria-label', 'Alterar a resposta para “' + pergunta + '”');
+
+          item.append(texto, valor, editar);
+          itens.append(item);
+        });
+
+        listaRevisao.replaceChildren(itens);
+      }
+
+      function apresentar(rota, moverFoco = true) {
+        const anterior = rotaAtual;
+        rotaAtual = rota;
+
+        const { pagina, indice } = rota;
+        const apresentacao = pagina === 'inicio' || pagina === 'lugares';
+        const questionario = pagina === 'pergunta' || pagina === 'edicao';
+        const emRevisao = pagina === 'revisao';
+
+        inicio.hidden = !apresentacao;
+        lugares.hidden = !apresentacao;
+        diagnostico.hidden = !questionario;
+        conclusao.hidden = apresentacao || questionario;
+        porId('devolutiva').hidden = pagina !== 'conclusao';
+        revisao.hidden = !emRevisao;
+        porId('nav-inicial').hidden = !apresentacao;
+        porId('voltar').hidden = apresentacao;
+        porId('rodape').hidden = !apresentacao;
+
+        let alvo = porId('titulo-inicio');
+        if (pagina === 'lugares') alvo = porId('titulo-lugares');
+
+        if (questionario) {
+          const primeira = pagina === 'pergunta' && indice === 0;
+          orientacoes.hidden = !primeira;
+          diagnostico.classList.toggle('somente-pergunta', !primeira);
+          perguntaAtual.textContent = perguntas[indice];
+
+          opcoes.forEach(botao => {
+            const valor = botao.dataset.resposta === 'sim';
+            botao.setAttribute('aria-pressed', String(respostas[indice] === valor));
+          });
+
+          alvo = primeira && (!anterior || anterior.pagina !== 'pergunta')
+            ? porId('titulo-orientacoes')
+            : perguntaAtual;
+        }
+
+        if (pagina === 'conclusao') alvo = porId('titulo-conclusao');
+
+        if (emRevisao) {
+          montarRevisao();
+          alvo = porId('titulo-revisao');
+
+          if (indiceRevisado !== null) {
+            alvo = listaRevisao.querySelector('[data-editar="' + indiceRevisado + '"]');
+            indiceRevisado = null;
+          }
+        }
+
+        if (moverFoco) alvo.focus({ preventScroll: true });
+
+        if (emRevisao && alvo.matches('[data-editar]')) {
+          alvo.scrollIntoView({ block: 'center' });
+        } else if (pagina === 'lugares') {
+          lugares.scrollIntoView();
+        } else if (moverFoco) {
+          window.scrollTo(0, 0);
+        }
+      }
+
+      function navegar(pagina, indice = null, substituir = false) {
+        const proxima = validarRota(
+          pagina,
+          indice,
+          substituir ? rotaAtual.temAnterior : true
+        );
+
+        if (historicoDisponivel) {
+          try {
+            const metodo = substituir ? 'replaceState' : 'pushState';
+            history[metodo](proxima, '', '#' + fragmentos[proxima.pagina]);
+          } catch {
+            historicoDisponivel = false;
+          }
+        }
+
+        if (!historicoDisponivel && !substituir) historicoLocal.push(rotaAtual);
+        apresentar(proxima);
+      }
+
+      function voltar() {
+        if (rotaAtual.temAnterior && historicoDisponivel) {
+          history.back();
+          return;
+        }
+
+        if (historicoLocal.length) {
+          apresentar(historicoLocal.pop());
+          return;
+        }
+
+        const { pagina, indice } = rotaAtual;
+
+        if (pagina === 'pergunta' && indice > 0) {
+          navegar('pergunta', indice - 1, true);
+        } else if (pagina === 'edicao') {
+          navegar('revisao', null, true);
+        } else if (pagina === 'revisao') {
+          navegar('conclusao', null, true);
+        } else if (pagina === 'conclusao') {
+          navegar('pergunta', perguntas.length - 1, true);
+        } else {
+          navegar('inicio', null, true);
+        }
+      }
+
+      document.querySelectorAll('[data-comecar]').forEach(link => {
+        link.addEventListener('click', evento => {
+          evento.preventDefault();
+          navegar(resultadoInterno ? 'conclusao' : 'pergunta');
+        });
+      });
+
+      document.querySelectorAll('[data-navegar]').forEach(link => {
+        link.addEventListener('click', evento => {
+          evento.preventDefault();
+          navegar(link.dataset.navegar);
+        });
+      });
+
+      document.querySelector('.pular').addEventListener('click', evento => {
+        evento.preventDefault();
+        porId('conteudo').focus();
+      });
+
+      porId('voltar').addEventListener('click', voltar);
+
+      opcoes.forEach(botao => {
+        botao.addEventListener('click', evento => {
+          // Evita que um duplo clique responda a duas perguntas.
+          if (evento.detail > 1) return;
+
+          const { pagina, indice } = rotaAtual;
+          if (pagina !== 'pergunta' && pagina !== 'edicao') return;
+
+          registrarResposta(indice, botao.dataset.resposta === 'sim');
+
+          if (pagina === 'edicao') {
+            indiceRevisado = indice;
+            voltar();
+          } else if (indice === perguntas.length - 1) {
+            navegar('conclusao');
+          } else {
+            navegar('pergunta', indice + 1);
+          }
+        });
+      });
+
+      porId('revisar').addEventListener('click', evento => {
+        evento.preventDefault();
+        indiceRevisado = null;
+        navegar('revisao');
+      });
+
+      listaRevisao.addEventListener('click', evento => {
+        const botao = evento.target.closest('[data-editar]');
+        if (!botao) return;
+
+        indiceRevisado = Number(botao.dataset.editar);
+        navegar('edicao', indiceRevisado);
+      });
+
+      porId('terminar-revisao').addEventListener('click', voltar);
+
+      function mensagemWhatsApp(valores) {
+        const linhas = valores.map((sim, indice) => {
+          return (indice + 1) + '. ' + (sim ? 'SIM' : 'NÃO');
+        });
+
+        return [
+          'Olá, Alinne! Tudo bem?',
+          '',
+          'Acabei de responder ao diagnóstico dos 7 Lugares Emocionais do Método O Seu Lugar® e gostaria de receber minha devolutiva personalizada.',
+          '',
+          'Minhas respostas:',
+          '',
+          ...linhas,
+          '',
+          'Quero descobrir de qual Lugar Emocional estou vivendo e dar o primeiro passo para retomar o meu lugar.'
+        ].join('\n');
+      }
+
+      porId('receber').addEventListener('click', () => {
+        if (rotaAtual.pagina !== 'conclusao' || !resultadoInterno) return;
+
+        // Abre a conversa com as respostas. A participante confirma o envio no WhatsApp.
+        const destino = 'https://wa.me/' + WHATSAPP_ALINNE
+          + '?text=' + encodeURIComponent(mensagemWhatsApp(respostas));
+
+        const link = document.createElement('a');
+        link.href = destino;
+        link.target = '_blank';
+        link.rel = 'noopener noreferrer';
+
+        document.body.append(link);
+        link.click();
+        link.remove();
+      });
+
+      window.addEventListener('popstate', () => apresentar(lerRota()));
+      document.documentElement.classList.remove('sem-js');
+      apresentar(lerRota(), false);
+    })();
+  </script>
+</body>
+</html>
